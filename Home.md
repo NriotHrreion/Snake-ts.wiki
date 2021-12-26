@@ -1,4 +1,4 @@
-## Thanks for your playing! Here is the guide.
+**Thanks for your playing! Here is the guide.**
 
 First, press "Space" to start the game.
 
